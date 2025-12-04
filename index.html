@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>light box animation</title>
+    <style>
+        body{
+            text-align: center;
+        }
+        a img{
+            height: 40vh;
+            width: 20vw;
+            transition: transform 0.2s ease;
+        }
+        a img:hover{
+            transform: scale(1.1);
+        }
+        .lightbox{
+            background-color: rgba(0, 0, 0, 0.8);
+            position: fixed;
+            height: 100vh;
+            width: 100vw;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.8s ease;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .lightbox img{
+            height: 40%;
+            width: 20%;
+        }
+        .lightbox:target{
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .close{
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <a href="#img1"><img src="img1.png" alt="insta"></a>
+    <a href="#img2"><img src="img2.png" alt="facebook"></a>
+    <a href="#img3"><img src="img3.png" alt="twitter"></a>
+    <a href="#img4"><img src="img4.png" alt="whatsapp"></a>
+    <a href="#img5"><img src="img5.png" alt="chrome"></a>
+    <a href="#img6"><img src="img6.png" alt="youtube"></a>
+    <a href="#img7"><img src="img7.png" alt="safari"></a>
+    <a href="#img8"><img src="img8.png" alt="spotify"></a>
+    <a href="#img9"><img src="img9.png" alt="snapchat"></a>
+    <div class="lightbox" id="img1">
+        <a href="#" class="close"></a>
+        <img src="img1.png" alt="insta">
+    </div>
+    <div class="lightbox" id="img2">
+        <a href="#" class="close"></a>
+        <img src="img2.png" alt="facebook">
+    </div>
+    <div class="lightbox" id="img3">
+        <a href="#" class="close"></a>
+        <img src="img3.png" alt="twitter">
+    </div>
+    <div class="lightbox" id="img4">
+        <a href="#" class="close"></a>
+        <img src="img4.png" alt="whatsapp">
+    </div>
+    <div class="lightbox" id="img5">
+        <a href="#" class="close"></a>
+        <img src="img5.png" alt="chrome">
+    </div>
+    <div class="lightbox" id="img6">
+        <a href="#" class="close"></a>
+        <img src="img6.png" alt="youtube">
+    </div>
+    <div class="lightbox" id="img7">
+        <a href="#" class="close"></a>
+        <img src="img7.png" alt="safari">
+    </div>
+    <div class="lightbox" id="img8">
+        <a href="#" class="close"></a>
+        <img src="img8.png" alt="spotify">
+    </div>
+    <div class="lightbox" id="img9">
+        <a href="#" class="close"></a>
+        <img src="img9.png" alt="snapchat">
+    </div>
+</body>
+</html>
